@@ -36,3 +36,19 @@ Counts of `Brnd_Sprsn_Flag` (from `count()`):
   and IDs are labels, not numbers.
 - Kept Prscrbr_Type_Src to check later whether results hold across
   specialty sources (NPPES vs. claims).
+  
+12/29/26:
+## Brand share distribution (2024)
+- `brand_share = Brnd_Tot_Clms / Tot_Clms`, calculated for the 794,605
+  prescribers whose brand claims aren't suppressed (622,278 are NA).
+- Summary: median 0.116, mean 0.174, range 0–1. The mean is above the
+  median, so the distribution is right-skewed.
+- Histogram: big spike at 0 (~180K prescribers with no brand claims),
+  main hump around 0.08–0.15, long right tail, and a spike at 1.00
+  (~25K prescribers with only brand claims).
+- The 1.00 spike is mostly low-volume prescribers: the most common
+  brand claim counts there are 11–20. (11 is the smallest value CMS
+  shows; 1–10 are suppressed.) A brand share of 1.0 from 11 claims is
+  much less meaningful than one from 1,000 claims.
+- Next step: consider a minimum total-claims cutoff before comparing
+  prescribers, and check which specialties make up the 0 and 1.00 spikes.

@@ -10,3 +10,5 @@ partd_2024 <- read_csv(
 )
 
 partd_2024 %>% count(Brnd_Sprsn_Flag)
+
+partd_2024 <- partd_2024 %>% mutate(brand_share = Brnd_Tot_Clms / Tot_Clms)
