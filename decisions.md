@@ -52,3 +52,11 @@ Counts of `Brnd_Sprsn_Flag` (from `count()`):
   much less meaningful than one from 1,000 claims.
 - Next step: consider a minimum total-claims cutoff before comparing
   prescribers, and check which specialties make up the 0 and 1.00 spikes.
+  
+12/30/26:
+- Analysis limited to Open Payments covered recipients. Excluded pharmacists, 
+pharmacies, and students/residents, because they can't appear in Open Payments. 
+Source: CMS Open Payments Glossary.
+- Filtered to Open Payments covered recipients (101 types): 1,416,883 → 1,310,633 
+prescribers (106,250 dropped). The brand_share = 1.00 spike disappears after filtering. 
+740,003 covered prescribers have an unsuppressed brand share.
